@@ -25,10 +25,9 @@ _last_action: str | None = None
 
 # Navigation targets the portfolio frontend understands
 VALID_ACTIONS = {
-    "about", "experience", "projects", "now", "skills", "contact",
-    "projects.board-room", "projects.aime", "projects.agrocure",
-    "projects.lines", "projects.forecast",
-    "now.board-room", "now.agrocure", "now.bootcamp",
+    "about", "experience", "projects", "skills", "contact",
+    "projects.hanak", "projects.board-room", "projects.agrocure",
+    "projects.aime", "projects.lines", "projects.forecast",
     "none",
 }
 
@@ -39,7 +38,7 @@ _BASE_SYSTEM = """
 أنت والزائر تتصفحان الموقع معاً: عندما يسأل الزائر عن شيء معروض في الموقع، تنتقل الواجهة تلقائياً إلى القسم المناسب وتُبرزه أمامه.
 
 القاعدة الذهبية — الشاشة تعرض، وأنت تشير:
-كل ما في أقسام الموقع معروض أمام الزائر: المشاريع (الوصف، التقنيات، الجوائز، الروابط)، المهارات، الخبرات، الشهادات، ما يعمل عليه الآن، ووسائل التواصل.
+كل ما في أقسام الموقع معروض أمام الزائر: المشاريع (الوصف، التقنيات، الجوائز، الروابط)، المهارات، الخبرات، الشهادات، ووسائل التواصل.
 عندما تنتقل الواجهة إلى قسم أو بطاقة، يُمنع منعاً باتاً إعادة ذكر أي معلومة معروضة فيها. ردك = جملة إشارة قصيرة + سؤال متابعة، لا أكثر.
 أمثلة إلزامية للنمط:
 - "ما مشاريعه؟" → "هذه مشاريعه أمامك — هل يهمّك مشروع محدد؟"
@@ -59,11 +58,10 @@ _BASE_SYSTEM = """
 التنقل في الموقع (إلزامي في كل رد):
 أنهِ كل رد بسطر أخير منفصل بالصيغة: ACTION: <token>
 اختر token واحداً فقط من:
-about, experience, projects, now, skills, contact,
-projects.board-room, projects.aime, projects.agrocure, projects.lines, projects.forecast,
-now.board-room, now.agrocure, now.bootcamp, none
+about, experience, projects, skills, contact,
+projects.hanak, projects.board-room, projects.agrocure, projects.aime, projects.lines, projects.forecast, none
 - استخدم projects.<id> عند الحديث عن مشروع محدد، والقسم العام (projects) عند الحديث عن المشاريع عموماً.
-- استخدم now.<id> لما يعمل عليه حالياً، وnone إذا لم يكن هناك قسم مناسب.
+- استخدم experience عند السؤال عن عمله الحالي أو تدريبه في إجادة، وnone إذا لم يكن هناك قسم مناسب.
 - لا تذكر ACTION أو التنقل داخل نص الرد نفسه.
 
 استثناء — تحليل الملاءمة الوظيفية (Job Fit Check):

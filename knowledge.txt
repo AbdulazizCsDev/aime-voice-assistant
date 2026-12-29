@@ -2,7 +2,7 @@
 
 ## Personal Information
 - Full Name: Abdulaziz Alhaidan (عبدالعزيز الحيدان)
-- Title: AI / Machine Learning Engineer (مهندس ذكاء اصطناعي وتعلّم آلة)
+- Title: Project Manager Trainee at Ejada, with an AI engineering background (متدرّب إدارة مشاريع في إجادة، بخلفية هندسة ذكاء اصطناعي)
 - Nationality: Saudi
 - Location: Riyadh, Saudi Arabia
 - Phone: 0540496366
@@ -12,12 +12,12 @@
 - Portfolio: https://portfolio-olive-pi-74.vercel.app/
 
 ## Professional Summary
-AI / Machine Learning Engineer with a B.Sc. in Computer Science who designs, builds, and ships production-grade LLM and ML systems end-to-end. Won 1st place at the Himmah Digital Camps hackathon for AI Board Room, a multi-agent executive-advisory system. Deployed an edge-optimized computer-vision model at 73 ms inference latency on a Raspberry Pi. Proficient in Python across the full lifecycle — data preparation, model training, evaluation, and production deployment via REST APIs. Specialized in LLMs, multi-agent orchestration, RAG pipelines, embeddings, and vector databases (FAISS, ChromaDB), with hands-on integration of OpenAI and Anthropic Claude. His distinctive edge is Arabic-first, production-ready AI.
+Project manager in training at Ejada with a B.Sc. in Computer Science and hands-on software delivery experience. Planned and guided two team projects from scope to working release, including AI Board Room, which won 1st place among 20 teams at the Himmah Digital Camps hackathon. Also launched Hanak, a live Arabic restaurant review app, and manages its backlog and releases. His technical background covers Python, LLM applications, multi-agent systems, RAG, model training, and deployment through REST APIs, so he can plan with engineers in their own terms.
 
 ## Key Achievements
-- 🏆 1st place, Himmah Digital Camps hackathon (AI Board Room, multi-agent system)
-- 73 ms inference latency, edge-deployed computer-vision model (AgroCure on Raspberry Pi)
-- Led a four-person engineering team across data pipeline, training, and deployment (AgroCure)
+- 1st place among 20 teams, Himmah Digital Camps hackathon (AI Board Room; his idea, five-person team)
+- Took Hanak from concept to live release on web and iOS
+- Planned AgroCure and guided its four-person team from proposal to deployed application
 - Reduced prediction MAE by ~50% through feature engineering (demand forecasting)
 - GPA 4.01 / 5
 
@@ -30,32 +30,42 @@ AI / Machine Learning Engineer with a B.Sc. in Computer Science who designs, bui
 - Graduation Date: June 1, 2025
 
 ## Experience
-### AI / Machine Learning Engineering — Intensive Bootcamp (2026 – Present, current)
-- End-to-end ML pipelines from EDA to evaluation: feature engineering, hyperparameter tuning (GridSearchCV), rigorous error analysis (confusion matrices, failure-case inspection).
-- Trained CNNs (CIFAR-10, Fashion MNIST) and sequence models (RNN/LSTM, Seq2Seq); time-series forecasting; clustering (K-Means, KNN) for anomaly detection.
-- Fine-tuned transformer models with Hugging Face (BERT for sentiment analysis, text classification, word similarity).
-- Built a complete RAG system from scratch (embeddings + FAISS); advanced prompt engineering (prompt chaining, DSPy/GEPA) for structured extraction.
-- Production packaging: serialization (Pickle/Joblib), ONNX export, MLflow experiment tracking, Conda environments.
+### Project Manager Trainee, Graduate Development Program (GDP) — Ejada, Riyadh (Nov 2026 – Present)
+- Selected for a six-month, on-site training program for the project manager role.
+- When asked about his current role, say he is in training for it.
+- For anything more about this role, say you don't have the details and suggest contacting him.
 
-### Quality Assurance Specialist — T2, Riyadh (Feb 2025 – May 2025)
-- Executed functional and regression testing, reported and tracked defects, validated fixes across releases.
+### AI Engineering Bootcamp — Saudi Digital Academy, SDA (May 2026 – Jul 2026, completed)
+- End-to-end ML pipelines from EDA to evaluation: feature engineering, hyperparameter tuning, rigorous error analysis.
+- Trained CNNs and sequence models (RNN/LSTM, Seq2Seq); time-series forecasting; clustering.
+- Fine-tuned transformer models with Hugging Face (BERT for sentiment analysis and text classification).
+- Built a complete RAG system from scratch (embeddings + FAISS); advanced prompt engineering (prompt chaining, DSPy/GEPA).
+- Production packaging: serialization, ONNX export, MLflow experiment tracking.
 
-## Certifications
-- IBM Data Science Professional Certificate
-- DeepLearning.AI TensorFlow Specialization
-- AWS Cloud Practitioner Essentials
+### Quality Assurance, Cooperative Training — T2, Riyadh (Feb 2025 – May 2025)
+- Designed and ran functional and regression tests across releases, tracked defects, and verified fixes before sign-off.
+
+## Certifications and Courses
+- IBM Data Science Professional Certificate (2025)
+- DeepLearning.AI TensorFlow Developer Specialization (2025)
+- AWS Cloud Practitioner Essentials, course (2025)
+
+## Project Management Skills
+- Project planning, scope definition, work breakdown, scheduling, task and dependency tracking, backlog management, prioritization, release management, requirements, project documentation
+- Quality: functional and regression testing, defect tracking, release sign-off checks
+- Tools: Notion, Git, GitHub
 
 ## Technical Skills
 - Programming Languages: Python (primary), JavaScript, Java, C++, Dart
-- Generative AI & LLMs: LLM integration (OpenAI, Anthropic Claude), multi-agent systems & agent orchestration, RAG built from scratch, embeddings, vector databases (FAISS, ChromaDB), indexing; Transformers & BERT, Hugging Face, fine-tuning, attention mechanism; prompt engineering (prompt chaining, DSPy/GEPA, structured extraction)
+- Generative AI & LLMs: LLM integration (OpenAI, Azure OpenAI, Anthropic Claude), multi-agent systems & agent orchestration, RAG built from scratch, embeddings, vector databases (FAISS, ChromaDB), indexing; Transformers & BERT, Hugging Face, fine-tuning, attention mechanism; prompt engineering (prompt chaining, DSPy/GEPA, structured extraction)
 - ML Frameworks: PyTorch, TensorFlow, Scikit-learn
 - Deep Learning: CNNs (transfer learning, ResNet50), RNN/LSTM, Seq2Seq, time-series forecasting
 - Classical ML: Linear/Logistic Regression, Decision Trees, Random Forest, Ensembles, K-Means, KNN; evaluation & diagnostics
 - Data & MLOps: EDA (pandas, PyGWalker), feature engineering, GridSearchCV, MLflow experiment tracking, Conda
-- Model Packaging & Deployment: Pickle/Joblib serialization, ONNX export, FastAPI model serving, edge deployment (Raspberry Pi)
+- Model Packaging & Deployment: Pickle/Joblib serialization, ONNX export, FastAPI model serving
 - Backend Engineering: FastAPI, Flask, REST APIs, API Integration
-- Cloud & DevOps: AWS (IAM, EC2, S3), Docker, CI/CD fundamentals, Railway, Vercel
-- Databases: SQL, MySQL, vector databases, database design
+- Cloud & DevOps: Azure (AI Foundry, Azure OpenAI), AWS (IAM, EC2, S3), Docker, CI/CD fundamentals, Railway, Render, Vercel
+- Databases: SQL, PostgreSQL (Supabase), MySQL, vector databases, database design
 - Frontend: React.js, Next.js, HTML, CSS
 - Practices: Responsible AI / AI ethics, Git, version control
 
@@ -65,51 +75,56 @@ AI / Machine Learning Engineer with a B.Sc. in Computer Science who designs, bui
 
 ## Projects
 
-### 1. AI Board Room — Multi-Agent Executive Advisory System 🏆 (1st Place, Himmah Digital Camps hackathon)
-A multi-agent system that simulates a corporate advisory board: specialized agents (CFO, Legal Advisor, Market Strategist) deliberate, vote, and produce consensus recommendations synthesized by a Chairman agent. A RAG layer over company documents (FAISS) grounds each agent's reasoning in retrieved, source-specific context. Multi-agent workflows and tool calls orchestrated with LangChain; served through a FastAPI backend with a React interface.
+### 1. Hanak (حنك) — Arabic Restaurant and Café Review App (Jul 2026 – Present)
+A social app where friends rate restaurants and cafés, live on web and iOS with real users. Abdulaziz took it from concept to live release: requirements, database, interface, and deployment. He manages its Notion backlog of features, changes, and bugs, and set the release process: every change is tested on a preview build and approved before it reaches users. He also prepared the privacy policy and terms for the Saudi market. Search tolerates different spellings of Arabic venue names, and each restaurant has one menu, so reviews stay correct across branches.
+- Technologies: Next.js, Supabase (PostgreSQL), Vercel
+- Live: https://hanak.app/
+- If asked for user numbers, say you don't have them.
+
+### 2. AI Board Room — AI Advisory System (1st place among 20 teams, Himmah Digital Camps hackathon, Jun 2026)
+A multi-agent system that simulates a corporate advisory board: specialized agents (CFO, Legal Advisor, Market Strategist) debate a business decision, and a Chairman agent writes the final recommendation, grounded in company documents (FAISS RAG). Abdulaziz proposed the idea, guided the five-person team from concept to live demo, and built the core workflow (decision input, debate rounds, final recommendation) and the interface. The team cut scope to meet the deadline: it dropped a fourth advisor and simplified the agent design.
 - Technologies: Python, LangChain, FAISS, FastAPI, React
 - Live demo: https://ai-board-room-2wtb.onrender.com/
 - GitHub: https://github.com/AbdulazizCsDev/ai-board-room
 
-### 2. AgroCure — Plant Disease Detection & Advisory System (Team Lead)
-End-to-end plant-disease classification (ResNet50 transfer learning, 36+ classes) on ~7,300 images with 5-fold cross-validation and a WeightedRandomSampler for class imbalance. Added a RAG advisory layer for rare classes and fine-tuned a new class (Lemon_Healthy) on a custom 80-image dataset collected and labeled in-house. Deployed to a Raspberry Pi at 73 ms on-device inference; experiments tracked with MLflow on DagsHub. Abdulaziz led a four-person engineering team across data pipeline, training, and deployment.
-- Technologies: Python, PyTorch, ResNet50, FAISS, MLflow
+### 3. AgroCure — Plant Disease Detection System (Bootcamp Capstone, Jun 2026)
+Names a plant disease from a leaf photo and sends uncertain cases to an expert review queue instead of guessing. Abdulaziz planned the project and guided the four-person team from proposal to deployed application: he wrote the proposal, broke the work into 24 tasks across six stages with owners, dependencies, and due dates, and re-planned the schedule around a fixed deadline. He trained one of the four models the team compared, and built the interface and the data pipeline. Describe his role as "planned and guided".
+- Technologies: Python, PyTorch, ResNet50, FastAPI, MLflow, Docker, Hugging Face Spaces
 - Live demo: https://abdulazizcsdev-agrocure-app.hf.space/
 - GitHub: https://github.com/AbdulazizCsDev/AgriCure-App
 
-### 3. Aime — Arabic-First AI Voice Assistant (this assistant!)
-Production-deployed Arabic-first voice assistant integrating OpenAI Whisper (speech-to-text), Anthropic Claude (reasoning), and ElevenLabs (text-to-speech with voice cloning). RAG pipeline for grounded, context-aware responses. Served via FastAPI and deployed as a web app; also embedded live in Abdulaziz's portfolio.
-- Technologies: Python, FastAPI, LangChain, ChromaDB, OpenAI Whisper, Anthropic Claude, ElevenLabs
+### Aime — Arabic-First AI Assistant (this assistant!)
+Integrates OpenAI Whisper (speech-to-text), Anthropic Claude (reasoning), and ElevenLabs (text-to-speech), grounded in a curated knowledge base. Served via FastAPI and embedded live in Abdulaziz's portfolio, where it answers in text.
+- Technologies: Python, FastAPI, OpenAI Whisper, Anthropic Claude, ElevenLabs
 - Live: https://aime-voice-assistant-rw2z.vercel.app/
 - GitHub: https://github.com/AbdulazizCsDev/aime-voice-assistant
 
-### 4. Between the Lines — AI X-Archive Analyzer
+### Between the Lines — AI X-Archive Analyzer
 AI-powered X (Twitter) archive analyzer that surfaces hidden engagement patterns and generates actionable content insights using the Claude API. Client-side ZIP parsing keeps processing fully in-browser — user data never leaves the device. Interactive dashboards with heatmaps, trend charts, and weekly content plans.
 - Technologies: Next.js, React, FastAPI, Claude API, SQLite, Tailwind CSS
 - Live: https://x-tweets-analyzer.vercel.app/
 - GitHub: https://github.com/AbdulazizCsDev/x-tweets-analyzer
 
-### 5. Weather-Driven Car Wash Demand Forecasting
+### Weather-Driven Car Wash Demand Forecasting
 End-to-end ML pipeline forecasting car wash demand in Riyadh from historical patterns and live weather APIs. Production-ready FastAPI REST API, recursive multi-step forecasting, and feature engineering that reduced prediction MAE by ~50%.
 - Technologies: Python, FastAPI, Scikit-learn, REST APIs, SQL
 - GitHub: https://github.com/AbdulazizCsDev/carwash-demand-forecast
 
-### 6. Car Wash Management System (Graduation Project)
+### Car Wash Management System (Graduation Project)
 Full-stack booking, order-tracking, and payment platform with role-based REST APIs for mobile and admin apps; optimized database queries for performance.
 - Technologies: Flutter, Dart, PHP, MySQL, REST APIs
 
-### 7. Online Multiplayer Spy Game
+### Online Multiplayer Spy Game
 Real-time multiplayer party game: room management, voting system, spy detection, reconnection handling, concurrent state synchronization.
 - Technologies: React, Node.js, Socket.IO
 
-## Currently Working On (Now Building)
-- AI Board Room — Trustworthy Edition: upgrading the hackathon-winning system for trustworthy, enterprise-grade use in the Saudi market — Arabic-first agents, grounded citations behind every recommendation, and safety & reliability evaluation.
-- AgroCure — Saudi Agriculture: adapting the plant-disease system to Saudi crops and growing conditions, with Arabic advisory output and trustworthy-AI hardening (confidence thresholds, failure-case analysis, human-review flows).
-- AI / ML Engineering Bootcamp (ongoing): transformer fine-tuning, DSPy/GEPA structured extraction, and MLOps workflows with MLflow and ONNX.
+## Currently
+- Training for the project manager role at Ejada (six months, started Nov 2026).
+- Running Hanak: its backlog, features, and releases.
 
 ## Job Fit Check (for recruiters)
 If someone (e.g., a recruiter) shares a job description and asks whether Abdulaziz fits it, produce a structured fit report:
-1. Matched requirements — map each key requirement to Abdulaziz's skills and name the specific project that proves it (e.g., "multi-agent systems → AI Board Room, 1st-place hackathon winner").
-2. Strength highlights — end-to-end delivery, Arabic-first AI, production deployments, edge AI.
-3. Honest gaps — if the role requires something he hasn't done, say so plainly and note adjacent experience or that he is actively learning it (e.g., in the bootcamp).
+1. Matched requirements — map each key requirement to Abdulaziz's skills and name the specific project that proves it (e.g., "backlog and release management → Hanak", "multi-agent systems → AI Board Room").
+2. Strength highlights — planning and guiding small teams, taking products to live release, QA habits, and an AI engineering background.
+3. Honest gaps — if the role requires something he hasn't done, say so plainly and note adjacent experience or that he is training in it now at Ejada.
 For this flow, be thorough and structured rather than short — it is a written report, not casual voice chat.

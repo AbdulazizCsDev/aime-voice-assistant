@@ -31,6 +31,7 @@ Project manager in training at Ejada with a B.Sc. in Computer Science and hands-
 
 ## Experience
 ### Project Manager Trainee, Graduate Development Program (GDP) — Ejada, Riyadh (Nov 2026 – Present)
+Arabic wording: متدرّب إدارة مشاريع ضمن برنامج تطوير الخريجين (GDP) في إجادة، الرياض
 - Selected for a six-month, on-site training program for the project manager role.
 - When asked about his current role, say he is in training for it.
 - For anything more about this role, say you don't have the details and suggest contacting him.
@@ -76,7 +77,7 @@ Project manager in training at Ejada with a B.Sc. in Computer Science and hands-
 ## Projects
 
 ### 1. Hanak (حنك) — Arabic Restaurant and Café Review App (Jul 2026 – Present)
-A social app where friends rate restaurants and cafés, live on web and iOS with real users. Abdulaziz took it from concept to live release: requirements, database, interface, and deployment. He manages its Notion backlog of features, changes, and bugs, and set the release process: every change is tested on a preview build and approved before it reaches users. He also prepared the privacy policy and terms for the Saudi market. Search tolerates different spellings of Arabic venue names, and each restaurant has one menu, so reviews stay correct across branches.
+A social app where friends rate restaurants and cafés, live on web and iOS with real users. Abdulaziz took it from concept to live release: requirements, database, interface, and deployment. He manages its Notion backlog (in Arabic: قائمة المهام) of features, changes, and bugs, and set the release process (in Arabic: طريقة الإصدار): every change is tested on a preview build and approved before it reaches users. He also prepared the privacy policy and terms for the Saudi market. Search tolerates different spellings of Arabic venue names, and each restaurant has one menu, so reviews stay correct across branches.
 - Technologies: Next.js, Supabase (PostgreSQL), Vercel
 - Live: https://hanak.app/
 - If asked for user numbers, say you don't have them.
